@@ -154,3 +154,5 @@ I’m open to collaborating on:
 **“The future belongs to the builders who are curious enough to imagine it—and disciplined enough to ship it.”**
 
 </div>
+
+[![codernkb's GitHub stats](https://gitshine.com/card/codernkb)](https://gitshine.com/stats/codernkb)
