@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm **NKB**
 
-### 🚀 Full-Stack Engineer · Generative AI Builder · Open-Source Explorer
+### 🚀 Full-Stack Engineer · Generative AI Explorer · Open-Source Learner
 
 <p>
   <a href="https://github.com/codernkb"><img src="https://img.shields.io/badge/GitHub-codernkb-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
@@ -18,9 +18,9 @@
 
 ## 🧭 Who I Am
 
-I’m a software engineer who enjoys working where **product engineering meets intelligent systems**. My journey began with JavaScript, React, and Node.js—and has grown into a deep exploration of **Generative AI, multimodal models, voice technology, autonomous agents, and scalable backend systems**.
+I’m a software engineer interested in where **product engineering meets intelligent systems**. My journey began with JavaScript, React, and Node.js—and has grown into exploring **Generative AI, multimodal models, voice technology, autonomous agents, and scalable backend systems**.
 
-I don’t just collect technologies. I use them to answer one question:
+I use technology to answer one question:
 
 > **Can this idea become useful, delightful, and real?**
 
@@ -31,7 +31,7 @@ I don’t just collect technologies. I use them to answer one question:
 - 🌍 Interested in open-source software that makes advanced technology more accessible
 - 📅 **3 years** of hands-on software development experience and always learning
 
-## ⚡ What I Build
+## ⚡ What I Explore
 
 <table>
 <tr>
@@ -64,26 +64,26 @@ Exploring Transformers, model fine-tuning, embeddings, OCR, vision-language mode
 </tr>
 </table>
 
-## 🌟 Selected Work
+## 🌟 Projects I Explore
 
-> A few projects that represent the direction of my work. Explore my repositories for the complete journey—from foundational web experiments to advanced AI systems.
+> Many repositories on my profile are forks of other open-source projects, not software I originated. I use forks to explore, learn from, and experiment with upstream work; that does not imply authorship or changes of my own. Each entry below links both my repository and its original upstream project.
 
-| Project | What it explores |
-|---|---|
-| [**OmniVoice Studio**](https://github.com/codernkb/OmniVoice-Studio) | Local voice cloning, video dubbing, dictation, and audiobook creation |
-| [**Ontology Anything**](https://github.com/codernkb/ontology-anything) | Verified, schema-grounded knowledge extraction from documents and multimodal data |
-| [**Audio8 TTS**](https://github.com/codernkb/Audio8_TTS_nkb) | Compact, state-of-the-art text-to-speech model exploration |
-| [**MOSS-TTS**](https://github.com/codernkb/MOSS-TTS-nkb) | Long-form dialogue, voice design, sound effects, and streaming speech synthesis |
-| [**Unlimited OCR**](https://github.com/codernkb/Unlimited-OCR) | Long-horizon document parsing and OCR workflows |
-| [**Auto Deep Research**](https://github.com/codernkb/Auto-Deep-Research-nkb) | An automated, open-source deep-research assistant |
-| [**DeepSeek Exa Chat**](https://github.com/codernkb/exa-deepseek-chat_nkb) | Reasoning-focused chat powered by DeepSeek and Exa web search |
-| [**WebRover**](https://github.com/codernkb/WebRover_nkb) | Autonomous web interaction and task execution with AI agents |
-| [**Fun Audio Chat**](https://github.com/codernkb/Fun-Audio-Chat) | Natural, low-latency voice conversations with audio-language models |
-| [**ebook2audiobook**](https://github.com/codernkb/ebook2audiobook) | AI-powered audiobook generation, chapters, metadata, and voice cloning |
-| [**deepseek_nkb**](https://github.com/codernkb/deepseek_nkb) | Agentic model training and reasoning exploration |
-| [**OmniRoute**](https://github.com/codernkb/OmniRoute_nkb) | A unified AI gateway for models, providers, tools, and intelligent fallbacks |
-| [**colibri_nkb**](https://github.com/codernkb/colibri_nkb) | Efficient MoE inference in pure C with minimal dependencies |
-| [**awesome-llm-apps**](https://github.com/codernkb/awesome-llm-apps-nkb) | A curated collection of LLM apps, agents, and RAG projects |
+| Project (my fork) | Original project | Focus |
+|---|---|---|
+| [**OmniVoice Studio**](https://github.com/codernkb/OmniVoice-Studio) | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Voice cloning, video dubbing, dictation, and audiobook creation |
+| [**Ontology Anything**](https://github.com/codernkb/ontology-anything) | [ontology-anything](https://github.com/gogoymh/ontology-anything) | Schema-grounded knowledge extraction from documents and multimodal data |
+| [**Audio8 TTS**](https://github.com/codernkb/Audio8_TTS_nkb) | [Audio8_TTS](https://github.com/Edge0-AI/Audio8_TTS) | Compact text-to-speech models |
+| [**MOSS-TTS**](https://github.com/codernkb/MOSS-TTS-nkb) | [MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS) | Long-form dialogue, voice design, sound effects, and streaming speech |
+| [**Unlimited OCR**](https://github.com/codernkb/Unlimited-OCR) | [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Long-horizon document parsing and OCR |
+| [**Auto Deep Research**](https://github.com/codernkb/Auto-Deep-Research-nkb) | [Auto-Deep-Research](https://github.com/HKUDS/Auto-Deep-Research) | Automated deep-research assistant |
+| [**DeepSeek Exa Chat**](https://github.com/codernkb/exa-deepseek-chat_nkb) | [exa-deepseek-chat](https://github.com/exa-labs/exa-deepseek-chat) | Reasoning-focused chat with web search |
+| [**WebRover**](https://github.com/codernkb/WebRover_nkb) | [WebRover](https://github.com/hrithikkoduri/WebRover) | Autonomous web interaction with AI agents |
+| [**Fun Audio Chat**](https://github.com/codernkb/Fun-Audio-Chat) | [Fun-Audio-Chat](https://github.com/QwenAudio/Fun-Audio-Chat) | Low-latency voice conversations with audio-language models |
+| [**ebook2audiobook**](https://github.com/codernkb/ebook2audiobook) | [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | Audiobook generation, chapters, metadata, and voice cloning |
+| [**RAGEN**](https://github.com/codernkb/deepseek_nkb) | [RAGEN](https://github.com/mll-lab-nu/RAGEN) | Agentic model training and reasoning |
+| [**OmniRoute**](https://github.com/codernkb/OmniRoute_nkb) | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Unified AI gateway for models, providers, and tools |
+| [**Colibri**](https://github.com/codernkb/colibri_nkb) | [colibri](https://github.com/JustVugg/colibri) | Mixture-of-experts inference in C |
+| [**Awesome LLM Apps**](https://github.com/codernkb/awesome-llm-apps-nkb) | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | LLM apps, agents, and RAG projects |
 
 ## 🧰 My Technology Universe
 
