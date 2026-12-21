@@ -71,8 +71,12 @@ Exploring Transformers, model fine-tuning, embeddings, OCR, vision-language mode
 | Project | What it explores |
 |---|---|
 | [**OmniVoice Studio**](https://github.com/codernkb/OmniVoice-Studio) | Local voice cloning, video dubbing, dictation, and audiobook creation |
+| [**Ontology Anything**](https://github.com/codernkb/ontology-anything) | Verified, schema-grounded knowledge extraction from documents and multimodal data |
+| [**Audio8 TTS**](https://github.com/codernkb/Audio8_TTS_nkb) | Compact, state-of-the-art text-to-speech model exploration |
+| [**MOSS-TTS**](https://github.com/codernkb/MOSS-TTS-nkb) | Long-form dialogue, voice design, sound effects, and streaming speech synthesis |
 | [**Unlimited OCR**](https://github.com/codernkb/Unlimited-OCR) | Long-horizon document parsing and OCR workflows |
 | [**Auto Deep Research**](https://github.com/codernkb/Auto-Deep-Research-nkb) | An automated, open-source deep-research assistant |
+| [**DeepSeek Exa Chat**](https://github.com/codernkb/exa-deepseek-chat_nkb) | Reasoning-focused chat powered by DeepSeek and Exa web search |
 | [**WebRover**](https://github.com/codernkb/WebRover_nkb) | Autonomous web interaction and task execution with AI agents |
 | [**Fun Audio Chat**](https://github.com/codernkb/Fun-Audio-Chat) | Natural, low-latency voice conversations with audio-language models |
 | [**ebook2audiobook**](https://github.com/codernkb/ebook2audiobook) | AI-powered audiobook generation, chapters, metadata, and voice cloning |
