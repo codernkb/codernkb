@@ -159,4 +159,4 @@ I’m open to collaborating on:
 
 </div>
 
-[![codernkb's GitHub stats](https://gitshine.com/card/codernkb)](https://gitshine.com/stats/codernkb)
+[![codernkb's contribution snake](https://gitshine.com/card/codernkb?layout=snake)](https://gitshine.com/stats/codernkb)
